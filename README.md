@@ -26,7 +26,7 @@
 const leo = {
   role:       "Backend Developer (IoT) @ AIR Institute",
   location:   "Salamanca, Spain 🇪🇸",
-  experience: "6+ years building backend systems",
+  experience: "7+ years building backend systems",
   focus:      ["IoT", "Microservices", "Clean Architecture", "API Design"],
   stack:      ["Node.js", "TypeScript", "Python", "PostgreSQL", "MongoDB", "Docker"],
   learning:   "always something new 🚀",
